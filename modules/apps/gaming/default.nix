@@ -34,7 +34,7 @@ let
       mvn -B dependency:go-offline -Dmaven.repo.local=$out
     '';
     dontInstall = true;
-    outputHash = "sha256-WMrZiEo8sfGpQ/fkmLxpPlIaQLwmmZ/H4dossiLTiio=";
+    outputHash = "sha256-ObhnujlquEJbsKQ0xmCOjBGmU8FrkrXrd4DWUMz5aPQ=";
     outputHashAlgo = "sha256";
     outputHashMode = "recursive";
   };
@@ -66,8 +66,8 @@ let
         $out/share/applications/starparse.desktop
       makeWrapper ${pkgs.jre}/bin/java $out/bin/starparse \
         --prefix LD_LIBRARY_PATH : "${lib.makeLibraryPath [
-          pkgs.libGL pkgs.glib pkgs.gtk3 pkgs.gtk2
-          pkgs.xorg.libX11 pkgs.xorg.libXtst pkgs.xorg.libXxf86vm
+          pkgs.libGL pkgs.glib pkgs.gtk3
+          pkgs.libx11 pkgs.libxtst pkgs.libxxf86vm
           pkgs.zlib pkgs.freetype pkgs.fontconfig
           pkgs.cairo pkgs.harfbuzz pkgs.pango pkgs.gdk-pixbuf
           pkgs.alsa-lib pkgs.at-spi2-core pkgs.ffmpeg

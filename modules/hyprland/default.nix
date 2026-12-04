@@ -29,8 +29,13 @@ in {
         name    = "Papirus-Dark";
         package = pkgs.papirus-icon-theme;
       };
+      gtk4.theme = {
+        name    = "gruvbox-dark";
+        package = pkgs.gruvbox-dark-gtk;
+      };
     };
     home.pointerCursor = {
+      enable  = true;
       name    = "Adwaita";
       package = pkgs.adwaita-icon-theme;
       size    = 24;
@@ -60,8 +65,11 @@ in {
     home.packages = with pkgs; [
       swaynotificationcenter
       wlogout
-      swww
+      awww
       waypaper
+      # waypaper hardcodes the old swww binary names; shim until it catches up
+      (pkgs.writeShellScriptBin "swww" ''exec ${pkgs.awww}/bin/awww "$@"'')
+      (pkgs.writeShellScriptBin "swww-daemon" ''exec ${pkgs.awww}/bin/awww-daemon "$@"'')
       swaylock      # lock screen
       grim          # screenshot
       slurp         # region select for screenshots

@@ -2,10 +2,10 @@
   description = "my nix config";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/release-25.11";
+    nixpkgs.url = "github:nixos/nixpkgs/release-26.11";
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixpkgs-unstable";
     home-manager = {
-      url = "github:nix-community/home-manager/release-25.11";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nur = {
@@ -31,6 +31,7 @@
       url = "github:outfoxxed/hy3";
       inputs.hyprland.follows = "hyprland";
     };
+    claude-desktop.url = "github:poeck/claude-desktop-nix-flake";
   };
 
   outputs = { self, nixpkgs, nixpkgs-unstable, deploy-rs, jovian-nixos, ... }@attrs:
@@ -78,6 +79,17 @@
             ./modules/agenix
          ];
       };
+       nixos-laptop = nixpkgs.lib.nixosSystem {
+         inherit system;
+         specialArgs = {
+           username = "charlie";
+           hostName = "laptop";
+           DE = [ "sway" ];
+           inputs = attrs;
+          inherit system;
+          } //attrs;
+         modules = [./.];
+       };
        nixos-console = jovian-nixos.inputs.nixpkgs.lib.nixosSystem {
          inherit system;
          specialArgs = {

@@ -1,4 +1,7 @@
-{ ... }: {
+{ claude-desktop, system, ... }:
+let
+  claudeDesktopPkg = claude-desktop.packages.${system}.default;
+in {
   imports = [ ./gaming ];
 
   services.mullvad-vpn.enable = true;
@@ -14,7 +17,7 @@
     (import ./vscodium)
     (import ./blender)
     ({ pkgs, ... }: {
-      home.packages = with pkgs; [ mullvad-vpn bambu-studio google-chrome freecad];
+      home.packages = with pkgs; [ mullvad-vpn bambu-studio google-chrome freecad claudeDesktopPkg uv python314 pinta ];
       programs.zathura.enable = true;
     })
   ];

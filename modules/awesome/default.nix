@@ -47,7 +47,7 @@
       arandr
       feh
       pamixer
-      xorg.xprop
+      xprop
       pfetch
     ];
   };
@@ -55,10 +55,10 @@
   environment.systemPackages = with pkgs; [
     luarocks
     eww
-    xfce.thunar
-    xfce.tumbler
-    xfce.thunar-volman
-    xfce.thunar-archive-plugin
+    thunar
+    tumbler
+    thunar-volman
+    thunar-archive-plugin
     xarchiver
     pavucontrol
   ];

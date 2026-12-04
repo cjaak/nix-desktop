@@ -4,21 +4,22 @@ let
 in
 {
   systemd.tmpfiles.rules = [
-    "d ${dataDir}/server 0775 share share - -"
-    "d ${dataDir}/server/keys 0770 share share - -"
-    "d ${dataDir}/server/deps 0775 share share - -"
+    "d ${dataDir} 0775 share share - -"
   ];
 
   virtualisation.oci-containers.containers.alvidaa = {
     image = "python:3-slim";
-    autoStart = true;
+    autoStart = false;
     # Install paho-mqtt into a persistent volume dir on first run only
     cmd = [
       "sh" "-c"
-      "cd /app && (test -d /app/deps/paho || pip install --target /app/deps paho-mqtt -q) && PYTHONPATH=/app/deps python vidaa_server.py 192.168.178.85 8765"
+      "cd /data/server && (test -d deps/paho || pip install --target deps paho-mqtt -q) && PYTHONPATH=deps python vidaa_server.py 192.168.178.85 8765"
+    ];
+    ports = [
+      "192.168.178.59:8765:8765"
     ];
     volumes = [
-      "${dataDir}/server:/app"
+      "${dataDir}:/data"
     ];
     extraOptions = [
       "-l=traefik.enable=true"

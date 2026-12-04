@@ -33,9 +33,6 @@
     mergerfs-tools
   ];
 
-  # This fixes the weird mergerfs permissions issue
-  boot.initrd.systemd.enable = true;
-
   fileSystems."/" = lib.mkForce
   { device = "rpool/nixos/empty";
     fsType = "zfs";

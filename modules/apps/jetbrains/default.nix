@@ -1,3 +1,3 @@
 { pkgs, ... }: {
-  home.packages = [ pkgs.jetbrains.idea-oss ];
+  home.packages = [ pkgs.intellij-idea ];
 }

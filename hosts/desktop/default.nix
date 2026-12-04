@@ -1,4 +1,4 @@
-{ hostName, username, system, deploy-rs, agenix, ... }: {
+{ config, hostName, username, system, deploy-rs, agenix, ... }: {
   imports = [
     ./hardware-configuration.nix
   ];
@@ -11,6 +11,11 @@
   ];
 
   system.stateVersion = "25.11";
+
+  boot.extraModulePackages = with config.boot.kernelPackages; [ v4l2loopback ];
+  boot.kernelModules = [ "v4l2loopback" ];
+
+  programs.nix-ld.enable = true;
 
   environment.systemPackages = [
     deploy-rs.packages.${system}.default
