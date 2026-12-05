@@ -35,6 +35,7 @@
       window_padding_width     = 15;
       hide_window_decorations  = true;
       confirm_os_window_close  = 0;
+      remember_window_size     = "no";
 
       # Look
 #      background_opacity         = "0.90";

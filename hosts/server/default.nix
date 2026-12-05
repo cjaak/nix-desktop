@@ -81,8 +81,8 @@
     wget
     iperf3
     eza
-    neofetch
-    (python310.withPackages(ps: with ps; [ pip ]))
+    fastfetch
+    (python313.withPackages(ps: with ps; [ pip ]))
     tmux
     rsync
     iotop
