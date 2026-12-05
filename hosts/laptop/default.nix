@@ -32,4 +32,9 @@
     HandleLidSwitch = "suspend";
     HandleLidSwitchExternalPower = "lock";
   };
+
+  services.openssh = {
+    enable = true;
+    settings.PasswordAuthentication = false;
+  };
 }
