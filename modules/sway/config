@@ -25,8 +25,10 @@ input type:keyboard {
 
 ### Key bindings
 bindsym $mod+Return exec $term
+bindsym $mod+t exec $term
 bindsym $mod+d exec $menu
-bindsym $mod+Shift+q kill
+bindsym $mod+g exec steam -gamepadui
+bindsym $mod+q kill
 bindsym $mod+Shift+e exec swaynag -t warning -m 'Exit sway?' -B 'Yes, exit' 'swaymsg exit'
 bindsym Ctrl+$mod+l exec $lock
 bindsym Print exec grim -g "$(slurp)" - | wl-copy
