@@ -40,6 +40,7 @@ in {
         _cfg="$HOME/.config/antimicrox/antimicrox_settings.ini"
         if [ ! -f "$_cfg" ] || [ -L "$_cfg" ]; then
           rm -f "$_cfg"
+          mkdir -p "$(dirname "$_cfg")"
           cat > "$_cfg" << 'EOF'
 [General]
 DisplayNames=0
