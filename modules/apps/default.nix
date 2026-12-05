@@ -1,6 +1,7 @@
-{ claude-desktop, system, ... }:
+{ claude-desktop, system, hostName, lib, ... }:
 let
   claudeDesktopPkg = claude-desktop.packages.${system}.default;
+  isDesktop = hostName == "desktop";
 in {
   imports = [ ./gaming ];
 
@@ -11,14 +12,16 @@ in {
     (import ./firefox)
     (import ./jetbrains)
     (import ./libreoffice)
-    (import ./obs)
-    (import ./onlyoffice)
     (import ./opencode)
     (import ./vscodium)
-    (import ./blender)
     ({ pkgs, ... }: {
-      home.packages = with pkgs; [ mullvad-vpn bambu-studio google-chrome freecad claudeDesktopPkg uv python314 pinta ];
+      home.packages = with pkgs; [ mullvad-vpn google-chrome claudeDesktopPkg uv python314 pinta ]
+        ++ lib.optionals isDesktop [ bambu-studio freecad ];
       programs.zathura.enable = true;
     })
+  ] ++ lib.optionals isDesktop [
+    (import ./obs)
+    (import ./onlyoffice)
+    (import ./blender)
   ];
 }
