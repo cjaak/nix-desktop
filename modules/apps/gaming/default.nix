@@ -34,7 +34,7 @@ let
       mvn -B dependency:go-offline -Dmaven.repo.local=$out
     '';
     dontInstall = true;
-    outputHash = "sha256-ObhnujlquEJbsKQ0xmCOjBGmU8FrkrXrd4DWUMz5aPQ=";
+    outputHash = "sha256-tTAgdXa1rO/03BSoXLBofcH1Y1fGcgRX0+fp67014Kc=";
     outputHashAlgo = "sha256";
     outputHashMode = "recursive";
   };
