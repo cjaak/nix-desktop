@@ -1,8 +1,9 @@
 # CLI only: this loads on every host, including headless ones.
-# Terminal emulators and fonts live in modules/apps/terminal.
+# Terminal emulators live in modules/apps/terminal. The nerd font stays here so WSLg apps on winix get it too.
 { pkgs, ... }: {
   imports = [
     ./fish
+    ./fonts
   ];
 
   environment.systemPackages = with pkgs; [

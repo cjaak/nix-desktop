@@ -295,29 +295,30 @@
 <text x="1140.6" y="1256.68" fill="#ebdbb2" font-size="13" text-anchor="middle" font-weight="normal">NixOS-WSL</text>
 <rect x="1350" y="700" width="440" height="600" rx="14" fill="#282828" fill-opacity="1" stroke="#83a598" stroke-width="2"/>
 <text x="1372" y="736" fill="#83a598" font-size="16" text-anchor="start" font-weight="bold">What the modules bring</text>
-<rect x="1372" y="760" width="6" height="58" rx="3" fill="#fb4934" fill-opacity="1" stroke="#fb4934" stroke-width="1.5"/>
+<rect x="1372" y="760" width="6" height="78" rx="3" fill="#fb4934" fill-opacity="1" stroke="#fb4934" stroke-width="1.5"/>
 <text x="1390" y="776" fill="#fb4934" font-size="14" text-anchor="start" font-weight="bold">core</text>
 <text x="1390" y="797" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">nix · locale · ssh hardening</text>
 <text x="1390" y="817" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">fish starship tmux nvim yazi</text>
-<rect x="1372" y="836" width="6" height="78" rx="3" fill="#b8bb26" fill-opacity="1" stroke="#b8bb26" stroke-width="1.5"/>
-<text x="1390" y="852" fill="#b8bb26" font-size="14" text-anchor="start" font-weight="bold">apps</text>
-<text x="1390" y="873" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">firefox discord vscodium jetbrains</text>
-<text x="1390" y="893" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">kitty wezterm ghostty</text>
-<text x="1390" y="913" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">steam lutris heroic (+swtor)</text>
-<rect x="1372" y="932" width="6" height="58" rx="3" fill="#b8bb26" fill-opacity="1" stroke="#b8bb26" stroke-width="1.5"/>
-<text x="1390" y="948" fill="#b8bb26" font-size="14" text-anchor="start" font-weight="bold">hardware</text>
-<text x="1390" y="969" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">pipewire bluetooth network</text>
-<text x="1390" y="989" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">nvidia printing rgb</text>
-<rect x="1372" y="1008" width="6" height="58" rx="3" fill="#b8bb26" fill-opacity="1" stroke="#b8bb26" stroke-width="1.5"/>
-<text x="1390" y="1024" fill="#b8bb26" font-size="14" text-anchor="start" font-weight="bold">virt</text>
-<text x="1390" y="1045" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">kind/k8s libvirt podman</text>
-<text x="1390" y="1065" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">waydroid</text>
-<rect x="1372" y="1084" width="6" height="58" rx="3" fill="#d3869b" fill-opacity="1" stroke="#d3869b" stroke-width="1.5"/>
-<text x="1390" y="1100" fill="#d3869b" font-size="14" text-anchor="start" font-weight="bold">awesome · hyprland · sway</text>
-<text x="1390" y="1121" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">window manager, bar,</text>
-<text x="1390" y="1141" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">launcher, lock, notifications</text>
-<rect x="1372" y="1160" width="6" height="58" rx="3" fill="#fe8019" fill-opacity="1" stroke="#fe8019" stroke-width="1.5"/>
-<text x="1390" y="1176" fill="#fe8019" font-size="14" text-anchor="start" font-weight="bold">homelab</text>
-<text x="1390" y="1197" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">zfs-root, podman services,</text>
-<text x="1390" y="1217" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">traefik, secrets, mover</text>
+<text x="1390" y="837" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">jetbrains mono nerd font</text>
+<rect x="1372" y="856" width="6" height="78" rx="3" fill="#b8bb26" fill-opacity="1" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="1390" y="872" fill="#b8bb26" font-size="14" text-anchor="start" font-weight="bold">apps</text>
+<text x="1390" y="893" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">firefox discord vscodium jetbrains</text>
+<text x="1390" y="913" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">kitty wezterm ghostty</text>
+<text x="1390" y="933" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">steam lutris heroic (+swtor)</text>
+<rect x="1372" y="952" width="6" height="58" rx="3" fill="#b8bb26" fill-opacity="1" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="1390" y="968" fill="#b8bb26" font-size="14" text-anchor="start" font-weight="bold">hardware</text>
+<text x="1390" y="989" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">pipewire bluetooth network</text>
+<text x="1390" y="1009" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">nvidia printing rgb</text>
+<rect x="1372" y="1028" width="6" height="58" rx="3" fill="#b8bb26" fill-opacity="1" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="1390" y="1044" fill="#b8bb26" font-size="14" text-anchor="start" font-weight="bold">virt</text>
+<text x="1390" y="1065" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">kind/k8s libvirt podman</text>
+<text x="1390" y="1085" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">waydroid</text>
+<rect x="1372" y="1104" width="6" height="58" rx="3" fill="#d3869b" fill-opacity="1" stroke="#d3869b" stroke-width="1.5"/>
+<text x="1390" y="1120" fill="#d3869b" font-size="14" text-anchor="start" font-weight="bold">awesome · hyprland · sway</text>
+<text x="1390" y="1141" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">window manager, bar,</text>
+<text x="1390" y="1161" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">launcher, lock, notifications</text>
+<rect x="1372" y="1180" width="6" height="58" rx="3" fill="#fe8019" fill-opacity="1" stroke="#fe8019" stroke-width="1.5"/>
+<text x="1390" y="1196" fill="#fe8019" font-size="14" text-anchor="start" font-weight="bold">homelab</text>
+<text x="1390" y="1217" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">zfs-root, podman services,</text>
+<text x="1390" y="1237" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">traefik, secrets, mover</text>
 </svg>

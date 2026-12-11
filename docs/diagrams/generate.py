@@ -249,7 +249,7 @@ def flake_structure():
     s.text(cx + 200, cy + 150, "home-manager", DIM, 12)
     s.text(cx + 200, cy + 166, "sharedModules →", DIM, 12)
     s.line([(cx + 350, cy + 68), (cx + 390, cy + 68)], RED, arrow=False, sw=1.5)
-    tools = ["fish", "starship", "tmux", "nvim", "yazi"]
+    tools = ["fish", "fonts", "starship", "tmux", "nvim", "yazi"]
     left, right = tools[:3], tools[3:]
     tree(s, cx + 404, cy + 54, left, GREEN, 86, step=34, trunk=cy + 68)
     tree(s, cx + 504, cy + 54, right, GREEN, 76, step=34, trunk=cy + 68)
@@ -297,7 +297,7 @@ def flake_structure():
     tree(s, x + 40, by + 54, ["discord", "firefox", "jetbrains", "libreoffice", "opencode",
                                "vscodium", "./terminal"], GREEN, 140, trunk=by + 34)
     s.text(x + 40, by + 300, "terminal: kitty · wezterm", DIM, 11.5)
-    s.text(x + 40, by + 316, "ghostty · nerd font", DIM, 11.5)
+    s.text(x + 40, by + 316, "ghostty", DIM, 11.5)
     s.chip(x + 210, by + 54, 140, "./gaming", GREEN)
     tree(s, x + 236, by + 92, ["steam", ("swtor", YELLOW, "5 4")], GREEN, 114, trunk=by + 82)
     s.text(x + 210, by + 172, "lutris · heroic", DIM, 11.5)
@@ -514,7 +514,7 @@ def hosts_diagram():
     s.rect(x, y, w, h, stroke=BLUE, fill=PANEL, rx=14, sw=2)
     s.text(x + 22, y + 36, "What the modules bring", BLUE, 16, weight="bold")
     rows = [
-        ("core", RED, ["nix · locale · ssh hardening", "fish starship tmux nvim yazi"]),
+        ("core", RED, ["nix · locale · ssh hardening", "fish starship tmux nvim yazi", "jetbrains mono nerd font"]),
         ("apps", GREEN, ["firefox discord vscodium jetbrains", "kitty wezterm ghostty", "steam lutris heroic (+swtor)"]),
         ("hardware", GREEN, ["pipewire bluetooth network", "nvidia printing rgb"]),
         ("virt", GREEN, ["kind/k8s libvirt podman", "waydroid"]),
