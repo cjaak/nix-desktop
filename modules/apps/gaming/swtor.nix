@@ -1,4 +1,4 @@
-{ config, pkgs, lib, hostName, ... }:
+{ config, pkgs, lib, ... }:
 let
   starparseDesktop = pkgs.makeDesktopItem {
     name = "starparse";
@@ -108,6 +108,10 @@ let
           --set WEBKIT_DISABLE_DMABUF_RENDERER 1
       '';
     };
-in lib.mkIf (hostName == "desktop") {
-  environment.systemPackages = [ starparse baras ];
+in {
+  options.my.apps.swtor.enable = lib.mkEnableOption "SWTOR combat parsers (StarParse, BARAS)";
+
+  config = lib.mkIf config.my.apps.swtor.enable {
+    environment.systemPackages = [ starparse baras ];
+  };
 }

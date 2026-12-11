@@ -27,17 +27,12 @@
       group = username;
       hashedPasswordFile = config.age.secrets.hashedUserPassword.path;
       extraGroups = [ "podman" "users" ];
-      openssh.authorizedKeys.keys = [ "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBwCrkUq76rnolIfL8eApseG7rlmxCWDlqPx2Xti/fYH chwiegand@proton.me" ];
     };
   };
   users.groups.${username}.gid = 1000;
 
   services.openssh = {
     enable = lib.mkDefault true;
-    settings = {
-      PasswordAuthentication = lib.mkDefault false;
-      PermitRootLogin = "no";
-    };
     ports = [ 69 ];
     hostKeys = [
       {

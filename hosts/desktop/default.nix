@@ -17,6 +17,10 @@
 
   programs.nix-ld.enable = true;
 
+  my.rgb.enable = true;
+  my.apps.workstation.enable = true;
+  my.apps.swtor.enable = true;
+
   environment.systemPackages = [
     deploy-rs.packages.${system}.default
     agenix.packages.${system}.default

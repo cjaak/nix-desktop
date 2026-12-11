@@ -173,10 +173,7 @@ in
     ];
   }];
 
-  services.openssh = {
-    enable = true;
-    settings.PasswordAuthentication = false;
-  };
+  services.openssh.enable = true;
 
   nix.settings = {
     substituters = [ "https://jovian.cachix.org" ];
@@ -200,9 +197,6 @@ in
 
   users.users.${username} = {
     extraGroups = [ "input" "video" ];
-    openssh.authorizedKeys.keys = [
-      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBwCrkUq76rnolIfL8eApseG7rlmxCWDlqPx2Xti/fYH chwiegand@proton.me"
-    ];
   };
 
   systemd.services.wg-quick-wg0.wantedBy = lib.mkForce [];

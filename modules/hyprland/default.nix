@@ -16,7 +16,6 @@ in {
   # wayland-session.nix sets this to true, which causes AwesomeWM to
   # double-start autostart apps (nm-applet, blueman) already launched by rc.lua
   services.xserver.desktopManager.runXdgAutostartIfNone = false;
-  programs.gamemode.enable = true;
 
   home-manager.users.${username} = { pkgs, ... }: {
     gtk = {
@@ -42,11 +41,7 @@ in {
       gtk.enable = true;
     };
     home.sessionVariables = {
-      LIBVA_DRIVER_NAME                    = "nvidia";
-      __GLX_VENDOR_LIBRARY_NAME            = "nvidia";
-      WLR_NO_HARDWARE_CURSORS              = "1";
-      # GBM_BACKEND=nvidia-drm is intentionally omitted: it breaks XWayland,
-      # which Proton (and therefore SWTOR) requires.
+      # nvidia-specific variables live in modules/hardware/nvidia
       GTK_CSD                              = "0";
       QT_WAYLAND_DISABLE_WINDOWDECORATION  = "1";
     };

@@ -1,24 +1,19 @@
-{ pkgs, username, ... }: {
+# CLI only: this loads on every host, including headless ones.
+# Terminal emulators and fonts live in modules/apps/terminal.
+{ pkgs, ... }: {
   imports = [
     ./fish
-    ./fonts
   ];
 
   environment.systemPackages = with pkgs; [
-    brightnessctl
     btop
     gh
-    ghostty
     mods
     nitch
-    playerctl
     ripgrep
-    todoist-electron
     unzip
-    vhs
     zoxide
     zip
-    unzip
     gcc
     python3
     python3Packages.pip
@@ -31,20 +26,9 @@
   ];
 
   home-manager.sharedModules = [
-    (import ./wezterm)
-    (import ./kitty)
     (import ./starship)
     (import ./tmux)
     (import ./nvim)
     (import ./yazi)
-    ({ ... }: {
-      programs.git = {
-        enable = true;
-        settings.user = {
-          name = username;
-          email = "chwiegand@proton.me";
-        };
-      };
-    })
   ];
 }
