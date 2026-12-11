@@ -1,0 +1,323 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1820" height="1330" viewBox="0 0 1820 1330" font-family="'JetBrainsMono Nerd Font','JetBrains Mono','Fira Code','DejaVu Sans Mono',monospace">
+<defs><marker id="afb4934" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fb4934"/></marker><marker id="ab8bb26" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8bb26"/></marker><marker id="afabd2f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fabd2f"/></marker><marker id="a83a598" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#83a598"/></marker><marker id="ad3869b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d3869b"/></marker><marker id="a8ec07c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8ec07c"/></marker><marker id="afe8019" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fe8019"/></marker><marker id="aa89984" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a89984"/></marker></defs>
+<rect width="100%" height="100%" rx="18" fill="#1d2021"/>
+<rect x="8" y="8" width="1804" height="1314" rx="14" fill="none" stroke="#83a598" stroke-width="2"/>
+<rect x="30" y="30" width="820" height="640" rx="14" fill="#282828" fill-opacity="1" stroke="#83a598" stroke-width="2"/>
+<rect x="30" y="30" width="820" height="56" rx="14" fill="#83a598" fill-opacity="0.12" stroke="#83a598" stroke-width="1.5"/>
+<line x1="64" y1="58" x2="79.0" y2="58.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="64" y1="58" x2="71.5" y2="71.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="64" y1="58" x2="56.5" y2="71.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="64" y1="58" x2="49.0" y2="58.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="64" y1="58" x2="56.5" y2="45.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="64" y1="58" x2="71.5" y2="45.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<text x="440.0" y="65" fill="#ebdbb2" font-size="18" text-anchor="middle" font-weight="bold">desktop</text>
+<text x="832" y="65" fill="#a89984" font-size="13" text-anchor="end" font-weight="normal">nixos-desktop</text>
+<text x="60" y="116" fill="#ebdbb2" font-size="15" text-anchor="start" font-weight="normal">System</text>
+<text x="360" y="116" fill="#ebdbb2" font-size="15" text-anchor="start" font-weight="normal">Specs</text>
+<rect x="52" y="128" width="288" height="176" rx="10" fill="#1d2021" fill-opacity="1" stroke="#665c54" stroke-width="1.5"/>
+<path d="M130,128 L130,304" fill="none" stroke="#665c54" stroke-width="1" stroke-linejoin="round"/>
+<text x="64" y="154" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">user</text>
+<text x="142" y="154" fill="#fb4934" font-size="13.5" text-anchor="start" font-weight="normal">charlie</text>
+<text x="64" y="181" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">host</text>
+<text x="142" y="181" fill="#fabd2f" font-size="13.5" text-anchor="start" font-weight="normal">desktop</text>
+<text x="64" y="208" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">kernel</text>
+<text x="142" y="208" fill="#b8bb26" font-size="13.5" text-anchor="start" font-weight="normal">6.18</text>
+<text x="64" y="235" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">shell</text>
+<text x="142" y="235" fill="#8ec07c" font-size="13.5" text-anchor="start" font-weight="normal">fish</text>
+<text x="64" y="262" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">login</text>
+<text x="142" y="262" fill="#d3869b" font-size="13.5" text-anchor="start" font-weight="normal">ly</text>
+<text x="64" y="289" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">de/wm</text>
+<text x="142" y="289" fill="#83a598" font-size="13.5" text-anchor="start" font-weight="normal">awesome+hyprland</text>
+<rect x="356" y="128" width="472" height="176" rx="10" fill="#1d2021" fill-opacity="1" stroke="#665c54" stroke-width="1.5"/>
+<path d="M434,128 L434,304" fill="none" stroke="#665c54" stroke-width="1" stroke-linejoin="round"/>
+<text x="368" y="154" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">CPU</text>
+<text x="446" y="154" fill="#fabd2f" font-size="13.5" text-anchor="start" font-weight="normal">Ryzen 7 9800X3D</text>
+<text x="368" y="181" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">Cores</text>
+<text x="446" y="181" fill="#b8bb26" font-size="13.5" text-anchor="start" font-weight="normal">8c / 16t</text>
+<text x="368" y="208" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">RAM</text>
+<text x="446" y="208" fill="#fb4934" font-size="13.5" text-anchor="start" font-weight="normal">64 GB</text>
+<text x="368" y="235" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">GPU</text>
+<text x="446" y="235" fill="#b8bb26" font-size="13.5" text-anchor="start" font-weight="normal">RTX 5070 Ti</text>
+<text x="368" y="262" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">vRAM</text>
+<text x="446" y="262" fill="#d3869b" font-size="13.5" text-anchor="start" font-weight="normal">16 GB</text>
+<text x="368" y="289" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">Disk</text>
+<text x="446" y="289" fill="#83a598" font-size="13.5" text-anchor="start" font-weight="normal">2 TB NVMe</text>
+<path d="M30,320 L850,320" fill="none" stroke="#83a598" stroke-width="1" stroke-linejoin="round"/>
+<text x="52" y="348" fill="#83a598" font-size="15" text-anchor="start" font-weight="normal">Display Configuration</text>
+<rect x="276.20000000000005" y="405.32" width="93.2" height="168.79999999999998" rx="8" fill="#1d2021" fill-opacity="1" stroke="#ebdbb2" stroke-width="1.2"/>
+<text x="322.80000000000007" y="481.71999999999997" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">1080×1920</text>
+<text x="322.80000000000007" y="498.71999999999997" fill="#a89984" font-size="12" text-anchor="middle" font-weight="normal">60Hz</text>
+<text x="322.80000000000007" y="515.72" fill="#a89984" font-size="10.5" text-anchor="middle" font-weight="normal">Huawei AD80HW</text>
+<rect x="373.40000000000003" y="356.0" width="226.39999999999998" height="93.2" rx="8" fill="#1d2021" fill-opacity="1" stroke="#ebdbb2" stroke-width="1.2"/>
+<text x="486.6" y="394.6" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">2560×1080</text>
+<text x="486.6" y="411.6" fill="#a89984" font-size="12" text-anchor="middle" font-weight="normal">60Hz</text>
+<text x="486.6" y="428.6" fill="#a89984" font-size="10.5" text-anchor="middle" font-weight="normal">LG UltraWide</text>
+<rect x="373.40000000000003" y="453.2" width="226.39999999999998" height="125.6" rx="8" fill="#1d2021" fill-opacity="1" stroke="#ebdbb2" stroke-width="1.2"/>
+<text x="486.6" y="508.0" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">2560×1440</text>
+<text x="486.6" y="525.0" fill="#fabd2f" font-size="12" text-anchor="middle" font-weight="normal">180Hz</text>
+<text x="486.6" y="542.0" fill="#a89984" font-size="10.5" text-anchor="middle" font-weight="normal">LG UltraGear</text>
+<path d="M30,590 L850,590" fill="none" stroke="#83a598" stroke-width="1" stroke-linejoin="round"/>
+<text x="52" y="618" fill="#83a598" font-size="15" text-anchor="start" font-weight="normal">Modules</text>
+<rect x="165.5" y="626" width="57.2" height="32" rx="6" fill="#fb4934" fill-opacity="0.13" stroke="#fb4934" stroke-width="1.5"/>
+<text x="194.1" y="646.68" fill="#ebdbb2" font-size="13" text-anchor="middle" font-weight="normal">core</text>
+<text x="234.7" y="647" fill="#a89984" font-size="15" text-anchor="middle" font-weight="normal">+</text>
+<rect x="246.7" y="626" width="57.2" height="32" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="275.3" y="646.68" fill="#ebdbb2" font-size="13" text-anchor="middle" font-weight="normal">apps</text>
+<text x="315.9" y="647" fill="#a89984" font-size="15" text-anchor="middle" font-weight="normal">+</text>
+<rect x="327.9" y="626" width="88.4" height="32" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="372.09999999999997" y="646.68" fill="#ebdbb2" font-size="13" text-anchor="middle" font-weight="normal">hardware</text>
+<text x="428.29999999999995" y="647" fill="#a89984" font-size="15" text-anchor="middle" font-weight="normal">+</text>
+<rect x="440.29999999999995" y="626" width="57.2" height="32" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="468.9" y="646.68" fill="#ebdbb2" font-size="13" text-anchor="middle" font-weight="normal">virt</text>
+<text x="509.49999999999994" y="647" fill="#a89984" font-size="15" text-anchor="middle" font-weight="normal">+</text>
+<rect x="521.5" y="626" width="80.6" height="32" rx="6" fill="#d3869b" fill-opacity="0.13" stroke="#d3869b" stroke-width="1.5"/>
+<text x="561.8" y="646.68" fill="#ebdbb2" font-size="13" text-anchor="middle" font-weight="normal">awesome</text>
+<text x="614.1" y="647" fill="#a89984" font-size="15" text-anchor="middle" font-weight="normal">+</text>
+<rect x="626.1" y="626" width="88.4" height="32" rx="6" fill="#d3869b" fill-opacity="0.13" stroke="#d3869b" stroke-width="1.5"/>
+<text x="670.3000000000001" y="646.68" fill="#ebdbb2" font-size="13" text-anchor="middle" font-weight="normal">hyprland</text>
+<rect x="880" y="30" width="440" height="640" rx="14" fill="#282828" fill-opacity="1" stroke="#83a598" stroke-width="2"/>
+<rect x="880" y="30" width="440" height="56" rx="14" fill="#83a598" fill-opacity="0.12" stroke="#83a598" stroke-width="1.5"/>
+<line x1="914" y1="58" x2="929.0" y2="58.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="914" y1="58" x2="921.5" y2="71.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="914" y1="58" x2="906.5" y2="71.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="914" y1="58" x2="899.0" y2="58.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="914" y1="58" x2="906.5" y2="45.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="914" y1="58" x2="921.5" y2="45.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<text x="1100.0" y="65" fill="#ebdbb2" font-size="18" text-anchor="middle" font-weight="bold">laptop</text>
+<text x="1302" y="65" fill="#a89984" font-size="13" text-anchor="end" font-weight="normal">nixos-laptop</text>
+<text x="910" y="116" fill="#ebdbb2" font-size="15" text-anchor="start" font-weight="normal">System</text>
+<rect x="902" y="128" width="396" height="149" rx="10" fill="#1d2021" fill-opacity="1" stroke="#665c54" stroke-width="1.5"/>
+<path d="M980,128 L980,277" fill="none" stroke="#665c54" stroke-width="1" stroke-linejoin="round"/>
+<text x="914" y="154" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">user</text>
+<text x="992" y="154" fill="#fb4934" font-size="13.5" text-anchor="start" font-weight="normal">charlie</text>
+<text x="914" y="181" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">host</text>
+<text x="992" y="181" fill="#fabd2f" font-size="13.5" text-anchor="start" font-weight="normal">laptop</text>
+<text x="914" y="208" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">shell</text>
+<text x="992" y="208" fill="#b8bb26" font-size="13.5" text-anchor="start" font-weight="normal">fish</text>
+<text x="914" y="235" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">login</text>
+<text x="992" y="235" fill="#8ec07c" font-size="13.5" text-anchor="start" font-weight="normal">greetd + tuigreet</text>
+<text x="914" y="262" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">de/wm</text>
+<text x="992" y="262" fill="#d3869b" font-size="13.5" text-anchor="start" font-weight="normal">sway</text>
+<text x="910" y="296" fill="#ebdbb2" font-size="15" text-anchor="start" font-weight="normal">Hardware (from config)</text>
+<rect x="902" y="308" width="396" height="149" rx="10" fill="#1d2021" fill-opacity="1" stroke="#665c54" stroke-width="1.5"/>
+<path d="M980,308 L980,457" fill="none" stroke="#665c54" stroke-width="1" stroke-linejoin="round"/>
+<text x="914" y="334" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">CPU</text>
+<text x="992" y="334" fill="#fabd2f" font-size="13.5" text-anchor="start" font-weight="normal">Intel</text>
+<text x="914" y="361" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">GPU</text>
+<text x="992" y="361" fill="#b8bb26" font-size="13.5" text-anchor="start" font-weight="normal">Intel iGPU</text>
+<text x="914" y="388" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">dGPU</text>
+<text x="992" y="388" fill="#b8bb26" font-size="13.5" text-anchor="start" font-weight="normal">NVIDIA, PRIME offload</text>
+<text x="914" y="415" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">power</text>
+<text x="992" y="415" fill="#8ec07c" font-size="13.5" text-anchor="start" font-weight="normal">ppd + thermald</text>
+<text x="914" y="442" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">lid</text>
+<text x="992" y="442" fill="#83a598" font-size="13.5" text-anchor="start" font-weight="normal">suspend</text>
+<rect x="902" y="476" width="396" height="92" rx="10" fill="none" fill-opacity="1" stroke="#665c54" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="920" y="504" fill="#a89984" font-size="13" text-anchor="start" font-weight="normal">Run games on the dGPU with</text>
+<text x="920" y="526" fill="#8ec07c" font-size="13" text-anchor="start" font-weight="normal">`nvidia-offload &lt;cmd&gt;`.</text>
+<text x="920" y="548" fill="#a89984" font-size="13" text-anchor="start" font-weight="normal">sshd on, key from users/charlie.</text>
+<path d="M880,590 L1320,590" fill="none" stroke="#83a598" stroke-width="1" stroke-linejoin="round"/>
+<text x="902" y="618" fill="#83a598" font-size="15" text-anchor="start" font-weight="normal">Modules</text>
+<rect x="930.4" y="626" width="47.2" height="32" rx="6" fill="#fb4934" fill-opacity="0.13" stroke="#fb4934" stroke-width="1.5"/>
+<text x="954.0" y="646.68" fill="#ebdbb2" font-size="13" text-anchor="middle" font-weight="normal">core</text>
+<text x="986.6" y="647" fill="#a89984" font-size="15" text-anchor="middle" font-weight="normal">+</text>
+<rect x="995.6" y="626" width="47.2" height="32" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="1019.2" y="646.68" fill="#ebdbb2" font-size="13" text-anchor="middle" font-weight="normal">apps</text>
+<text x="1051.8" y="647" fill="#a89984" font-size="15" text-anchor="middle" font-weight="normal">+</text>
+<rect x="1060.8" y="626" width="78.4" height="32" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="1100.0" y="646.68" fill="#ebdbb2" font-size="13" text-anchor="middle" font-weight="normal">hardware</text>
+<text x="1148.2" y="647" fill="#a89984" font-size="15" text-anchor="middle" font-weight="normal">+</text>
+<rect x="1157.2" y="626" width="47.2" height="32" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="1180.8" y="646.68" fill="#ebdbb2" font-size="13" text-anchor="middle" font-weight="normal">virt</text>
+<text x="1213.4" y="647" fill="#a89984" font-size="15" text-anchor="middle" font-weight="normal">+</text>
+<rect x="1222.4" y="626" width="47.2" height="32" rx="6" fill="#d3869b" fill-opacity="0.13" stroke="#d3869b" stroke-width="1.5"/>
+<text x="1246.0" y="646.68" fill="#ebdbb2" font-size="13" text-anchor="middle" font-weight="normal">sway</text>
+<rect x="1350" y="30" width="440" height="640" rx="14" fill="#282828" fill-opacity="1" stroke="#83a598" stroke-width="2"/>
+<rect x="1350" y="30" width="440" height="56" rx="14" fill="#83a598" fill-opacity="0.12" stroke="#83a598" stroke-width="1.5"/>
+<line x1="1384" y1="58" x2="1399.0" y2="58.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="1384" y1="58" x2="1391.5" y2="71.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="1384" y1="58" x2="1376.5" y2="71.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="1384" y1="58" x2="1369.0" y2="58.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="1384" y1="58" x2="1376.5" y2="45.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="1384" y1="58" x2="1391.5" y2="45.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<text x="1570.0" y="65" fill="#ebdbb2" font-size="18" text-anchor="middle" font-weight="bold">console</text>
+<text x="1772" y="65" fill="#a89984" font-size="13" text-anchor="end" font-weight="normal">nixos-console</text>
+<text x="1380" y="116" fill="#ebdbb2" font-size="15" text-anchor="start" font-weight="normal">System</text>
+<rect x="1372" y="128" width="396" height="149" rx="10" fill="#1d2021" fill-opacity="1" stroke="#665c54" stroke-width="1.5"/>
+<path d="M1450,128 L1450,277" fill="none" stroke="#665c54" stroke-width="1" stroke-linejoin="round"/>
+<text x="1384" y="154" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">user</text>
+<text x="1462" y="154" fill="#fb4934" font-size="13.5" text-anchor="start" font-weight="normal">charlie</text>
+<text x="1384" y="181" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">host</text>
+<text x="1462" y="181" fill="#fabd2f" font-size="13.5" text-anchor="start" font-weight="normal">console</text>
+<text x="1384" y="208" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">shell</text>
+<text x="1462" y="208" fill="#b8bb26" font-size="13.5" text-anchor="start" font-weight="normal">fish</text>
+<text x="1384" y="235" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">login</text>
+<text x="1462" y="235" fill="#8ec07c" font-size="13.5" text-anchor="start" font-weight="normal">sddm autologin</text>
+<text x="1384" y="262" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">de/wm</text>
+<text x="1462" y="262" fill="#d3869b" font-size="13.5" text-anchor="start" font-weight="normal">Steam gamescope</text>
+<text x="1380" y="296" fill="#ebdbb2" font-size="15" text-anchor="start" font-weight="normal">Hardware</text>
+<rect x="1372" y="308" width="396" height="122" rx="10" fill="#1d2021" fill-opacity="1" stroke="#665c54" stroke-width="1.5"/>
+<path d="M1450,308 L1450,430" fill="none" stroke="#665c54" stroke-width="1" stroke-linejoin="round"/>
+<text x="1384" y="334" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">board</text>
+<text x="1462" y="334" fill="#fabd2f" font-size="13.5" text-anchor="start" font-weight="normal">B450I ITX</text>
+<text x="1384" y="361" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">CPU</text>
+<text x="1462" y="361" fill="#fabd2f" font-size="13.5" text-anchor="start" font-weight="normal">AMD</text>
+<text x="1384" y="388" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">GPU</text>
+<text x="1462" y="388" fill="#b8bb26" font-size="13.5" text-anchor="start" font-weight="normal">AMD (amdgpu)</text>
+<text x="1384" y="415" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">disk</text>
+<text x="1462" y="415" fill="#83a598" font-size="13.5" text-anchor="start" font-weight="normal">NVMe + 489 GB HDD</text>
+<rect x="1372" y="450" width="396" height="118" rx="10" fill="none" fill-opacity="1" stroke="#665c54" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="1390" y="478" fill="#a89984" font-size="13" text-anchor="start" font-weight="normal">Boots straight into Steam game</text>
+<text x="1390" y="500" fill="#a89984" font-size="13" text-anchor="start" font-weight="normal">mode. Plasma 6 is the desktop</text>
+<text x="1390" y="522" fill="#a89984" font-size="13" text-anchor="start" font-weight="normal">session. Decky Loader, Jellyfin,</text>
+<text x="1390" y="544" fill="#a89984" font-size="13" text-anchor="start" font-weight="normal">WireGuard toggle.</text>
+<path d="M1350,590 L1790,590" fill="none" stroke="#83a598" stroke-width="1" stroke-linejoin="round"/>
+<text x="1372" y="618" fill="#83a598" font-size="15" text-anchor="start" font-weight="normal">Modules</text>
+<rect x="1469.6" y="626" width="57.2" height="32" rx="6" fill="#fb4934" fill-opacity="0.13" stroke="#fb4934" stroke-width="1.5"/>
+<text x="1498.1999999999998" y="646.68" fill="#ebdbb2" font-size="13" text-anchor="middle" font-weight="normal">core</text>
+<text x="1538.8" y="647" fill="#a89984" font-size="15" text-anchor="middle" font-weight="normal">+</text>
+<rect x="1550.8" y="626" width="119.6" height="32" rx="6" fill="#fe8019" fill-opacity="0.13" stroke="#fe8019" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="1610.6" y="646.68" fill="#ebdbb2" font-size="13" text-anchor="middle" font-weight="normal">jovian-nixos</text>
+<rect x="30" y="700" width="820" height="600" rx="14" fill="#282828" fill-opacity="1" stroke="#83a598" stroke-width="2"/>
+<rect x="30" y="700" width="820" height="56" rx="14" fill="#83a598" fill-opacity="0.12" stroke="#83a598" stroke-width="1.5"/>
+<line x1="64" y1="728" x2="79.0" y2="728.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="64" y1="728" x2="71.5" y2="741.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="64" y1="728" x2="56.5" y2="741.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="64" y1="728" x2="49.0" y2="728.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="64" y1="728" x2="56.5" y2="715.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="64" y1="728" x2="71.5" y2="715.0" stroke="#83a598" stroke-width="3.5" stroke-linecap="round"/>
+<text x="440.0" y="735" fill="#ebdbb2" font-size="18" text-anchor="middle" font-weight="bold">server</text>
+<text x="832" y="735" fill="#a89984" font-size="13" text-anchor="end" font-weight="normal">nixos-server · deploy-rs</text>
+<text x="60" y="786" fill="#ebdbb2" font-size="15" text-anchor="start" font-weight="normal">System</text>
+<rect x="52" y="798" width="288" height="149" rx="10" fill="#1d2021" fill-opacity="1" stroke="#665c54" stroke-width="1.5"/>
+<path d="M130,798 L130,947" fill="none" stroke="#665c54" stroke-width="1" stroke-linejoin="round"/>
+<text x="64" y="824" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">user</text>
+<text x="142" y="824" fill="#fb4934" font-size="13.5" text-anchor="start" font-weight="normal">charlie</text>
+<text x="64" y="851" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">host</text>
+<text x="142" y="851" fill="#fabd2f" font-size="13.5" text-anchor="start" font-weight="normal">server</text>
+<text x="64" y="878" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">shell</text>
+<text x="142" y="878" fill="#b8bb26" font-size="13.5" text-anchor="start" font-weight="normal">fish</text>
+<text x="64" y="905" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">access</text>
+<text x="142" y="905" fill="#8ec07c" font-size="13.5" text-anchor="start" font-weight="normal">ssh (key only)</text>
+<text x="64" y="932" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">de/wm</text>
+<text x="142" y="932" fill="#d3869b" font-size="13.5" text-anchor="start" font-weight="normal">none</text>
+<text x="360" y="786" fill="#ebdbb2" font-size="15" text-anchor="start" font-weight="normal">Storage</text>
+<rect x="356" y="798" width="472" height="149" rx="10" fill="#1d2021" fill-opacity="1" stroke="#665c54" stroke-width="1.5"/>
+<path d="M434,798 L434,947" fill="none" stroke="#665c54" stroke-width="1" stroke-linejoin="round"/>
+<text x="368" y="824" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">root</text>
+<text x="446" y="824" fill="#8ec07c" font-size="13.5" text-anchor="start" font-weight="normal">ZFS, wiped each boot</text>
+<text x="368" y="851" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">keep</text>
+<text x="446" y="851" fill="#8ec07c" font-size="13.5" text-anchor="start" font-weight="normal">/persist</text>
+<text x="368" y="878" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">data</text>
+<text x="446" y="878" fill="#83a598" font-size="13.5" text-anchor="start" font-weight="normal">data1 + data2 (mergerfs)</text>
+<text x="368" y="905" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">parity</text>
+<text x="446" y="905" fill="#d3869b" font-size="13.5" text-anchor="start" font-weight="normal">snapraid</text>
+<text x="368" y="932" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">cache</text>
+<text x="446" y="932" fill="#fabd2f" font-size="13.5" text-anchor="start" font-weight="normal">/mnt/cache + mover</text>
+<path d="M30,970 L850,970" fill="none" stroke="#83a598" stroke-width="1" stroke-linejoin="round"/>
+<text x="52" y="998" fill="#83a598" font-size="15" text-anchor="start" font-weight="normal">Services (podman + traefik)</text>
+<rect x="56" y="1016" width="74.5" height="28" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="93.25" y="1034.5" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">traefik</text>
+<rect x="140.5" y="1016" width="89.5" height="28" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="185.25" y="1034.5" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">nextcloud</text>
+<rect x="240.0" y="1016" width="67.0" height="28" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="273.5" y="1034.5" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">immich</text>
+<rect x="317.0" y="1016" width="82.0" height="28" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="358.0" y="1034.5" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">jellyfin</text>
+<rect x="409.0" y="1016" width="119.5" height="28" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="468.75" y="1034.5" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">paperless-ngx</text>
+<rect x="538.5" y="1016" width="104.5" height="28" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="590.75" y="1034.5" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">vaultwarden</text>
+<rect x="653.0" y="1016" width="44.5" height="28" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="675.25" y="1034.5" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">arr</text>
+<rect x="707.5" y="1016" width="104.5" height="28" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="759.75" y="1034.5" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">qbittorrent</text>
+<rect x="56" y="1054" width="74.5" height="28" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="93.25" y="1072.5" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">grafana</text>
+<rect x="140.5" y="1054" width="97.0" height="28" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="189.0" y="1072.5" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">monitoring</text>
+<rect x="247.5" y="1054" width="82.0" height="28" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="288.5" y="1072.5" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">homepage</text>
+<rect x="339.5" y="1054" width="104.5" height="28" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="391.75" y="1072.5" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">filebrowser</text>
+<rect x="454.0" y="1054" width="119.5" height="28" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="513.75" y="1072.5" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">pingvin-share</text>
+<rect x="583.5" y="1054" width="97.0" height="28" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="632.0" y="1072.5" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">timetagger</text>
+<rect x="56" y="1092" width="142.0" height="28" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="127.0" y="1110.5" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">rreading-glasses</text>
+<rect x="208.0" y="1092" width="89.5" height="28" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="252.75" y="1110.5" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">redirects</text>
+<rect x="307.5" y="1092" width="74.5" height="28" rx="6" fill="#b8bb26" fill-opacity="0.13" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="344.75" y="1110.5" fill="#ebdbb2" font-size="12.5" text-anchor="middle" font-weight="normal">alvidaa</text>
+<text x="56" y="1152" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">secrets via agenix · alerts via email</text>
+<path d="M30,1200 L850,1200" fill="none" stroke="#83a598" stroke-width="1" stroke-linejoin="round"/>
+<text x="52" y="1228" fill="#83a598" font-size="15" text-anchor="start" font-weight="normal">Modules</text>
+<rect x="310.7" y="1236" width="57.2" height="32" rx="6" fill="#fb4934" fill-opacity="0.13" stroke="#fb4934" stroke-width="1.5"/>
+<text x="339.3" y="1256.68" fill="#ebdbb2" font-size="13" text-anchor="middle" font-weight="normal">core</text>
+<text x="379.9" y="1257" fill="#a89984" font-size="15" text-anchor="middle" font-weight="normal">+</text>
+<rect x="391.9" y="1236" width="80.6" height="32" rx="6" fill="#fe8019" fill-opacity="0.13" stroke="#fe8019" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="432.2" y="1256.68" fill="#ebdbb2" font-size="13" text-anchor="middle" font-weight="normal">homelab</text>
+<text x="484.5" y="1257" fill="#a89984" font-size="15" text-anchor="middle" font-weight="normal">+</text>
+<rect x="496.5" y="1236" width="72.8" height="32" rx="6" fill="#fe8019" fill-opacity="0.13" stroke="#fe8019" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="532.9" y="1256.68" fill="#ebdbb2" font-size="13" text-anchor="middle" font-weight="normal">agenix</text>
+<rect x="880" y="700" width="440" height="600" rx="14" fill="#282828" fill-opacity="1" stroke="#d3869b" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="880" y="700" width="440" height="56" rx="14" fill="#d3869b" fill-opacity="0.12" stroke="#d3869b" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="914" y1="728" x2="929.0" y2="728.0" stroke="#d3869b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="914" y1="728" x2="921.5" y2="741.0" stroke="#d3869b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="914" y1="728" x2="906.5" y2="741.0" stroke="#d3869b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="914" y1="728" x2="899.0" y2="728.0" stroke="#d3869b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="914" y1="728" x2="906.5" y2="715.0" stroke="#d3869b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="914" y1="728" x2="921.5" y2="715.0" stroke="#d3869b" stroke-width="3.5" stroke-linecap="round"/>
+<text x="1100.0" y="735" fill="#ebdbb2" font-size="18" text-anchor="middle" font-weight="bold">winix</text>
+<text x="1302" y="735" fill="#a89984" font-size="13" text-anchor="end" font-weight="normal">WSL · WIP</text>
+<text x="910" y="786" fill="#ebdbb2" font-size="15" text-anchor="start" font-weight="normal">System</text>
+<rect x="902" y="798" width="396" height="122" rx="10" fill="#1d2021" fill-opacity="1" stroke="#665c54" stroke-width="1.5"/>
+<path d="M980,798 L980,920" fill="none" stroke="#665c54" stroke-width="1" stroke-linejoin="round"/>
+<text x="914" y="824" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">user</text>
+<text x="992" y="824" fill="#fb4934" font-size="13.5" text-anchor="start" font-weight="normal">charlie</text>
+<text x="914" y="851" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">host</text>
+<text x="992" y="851" fill="#fabd2f" font-size="13.5" text-anchor="start" font-weight="normal">winix</text>
+<text x="914" y="878" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">shell</text>
+<text x="992" y="878" fill="#b8bb26" font-size="13.5" text-anchor="start" font-weight="normal">fish</text>
+<text x="914" y="905" fill="#ebdbb2" font-size="13.5" text-anchor="start" font-weight="normal">de/wm</text>
+<text x="992" y="905" fill="#8ec07c" font-size="13.5" text-anchor="start" font-weight="normal">none</text>
+<rect x="902" y="950" width="396" height="120" rx="10" fill="none" fill-opacity="1" stroke="#665c54" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="920" y="980" fill="#a89984" font-size="13" text-anchor="start" font-weight="normal">The CLI setup on WSL.</text>
+<text x="920" y="1002" fill="#a89984" font-size="13" text-anchor="start" font-weight="normal">Goes through ./. with DE = null</text>
+<text x="920" y="1024" fill="#a89984" font-size="13" text-anchor="start" font-weight="normal">like the server, so it gets</text>
+<text x="920" y="1046" fill="#a89984" font-size="13" text-anchor="start" font-weight="normal">core + users, nothing graphical.</text>
+<path d="M880,1200 L1320,1200" fill="none" stroke="#d3869b" stroke-width="1" stroke-linejoin="round"/>
+<text x="902" y="1228" fill="#d3869b" font-size="15" text-anchor="start" font-weight="normal">Modules</text>
+<rect x="1011.3" y="1236" width="57.2" height="32" rx="6" fill="#fb4934" fill-opacity="0.13" stroke="#fb4934" stroke-width="1.5"/>
+<text x="1039.8999999999999" y="1256.68" fill="#ebdbb2" font-size="13" text-anchor="middle" font-weight="normal">core</text>
+<text x="1080.5" y="1257" fill="#a89984" font-size="15" text-anchor="middle" font-weight="normal">+</text>
+<rect x="1092.5" y="1236" width="96.2" height="32" rx="6" fill="#fe8019" fill-opacity="0.13" stroke="#fe8019" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="1140.6" y="1256.68" fill="#ebdbb2" font-size="13" text-anchor="middle" font-weight="normal">NixOS-WSL</text>
+<rect x="1350" y="700" width="440" height="600" rx="14" fill="#282828" fill-opacity="1" stroke="#83a598" stroke-width="2"/>
+<text x="1372" y="736" fill="#83a598" font-size="16" text-anchor="start" font-weight="bold">What the modules bring</text>
+<rect x="1372" y="760" width="6" height="58" rx="3" fill="#fb4934" fill-opacity="1" stroke="#fb4934" stroke-width="1.5"/>
+<text x="1390" y="776" fill="#fb4934" font-size="14" text-anchor="start" font-weight="bold">core</text>
+<text x="1390" y="797" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">nix · locale · ssh hardening</text>
+<text x="1390" y="817" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">fish starship tmux nvim yazi</text>
+<rect x="1372" y="836" width="6" height="78" rx="3" fill="#b8bb26" fill-opacity="1" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="1390" y="852" fill="#b8bb26" font-size="14" text-anchor="start" font-weight="bold">apps</text>
+<text x="1390" y="873" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">firefox discord vscodium jetbrains</text>
+<text x="1390" y="893" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">kitty wezterm ghostty</text>
+<text x="1390" y="913" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">steam lutris heroic (+swtor)</text>
+<rect x="1372" y="932" width="6" height="58" rx="3" fill="#b8bb26" fill-opacity="1" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="1390" y="948" fill="#b8bb26" font-size="14" text-anchor="start" font-weight="bold">hardware</text>
+<text x="1390" y="969" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">pipewire bluetooth network</text>
+<text x="1390" y="989" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">nvidia printing rgb</text>
+<rect x="1372" y="1008" width="6" height="58" rx="3" fill="#b8bb26" fill-opacity="1" stroke="#b8bb26" stroke-width="1.5"/>
+<text x="1390" y="1024" fill="#b8bb26" font-size="14" text-anchor="start" font-weight="bold">virt</text>
+<text x="1390" y="1045" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">kind/k8s libvirt podman</text>
+<text x="1390" y="1065" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">waydroid</text>
+<rect x="1372" y="1084" width="6" height="58" rx="3" fill="#d3869b" fill-opacity="1" stroke="#d3869b" stroke-width="1.5"/>
+<text x="1390" y="1100" fill="#d3869b" font-size="14" text-anchor="start" font-weight="bold">awesome · hyprland · sway</text>
+<text x="1390" y="1121" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">window manager, bar,</text>
+<text x="1390" y="1141" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">launcher, lock, notifications</text>
+<rect x="1372" y="1160" width="6" height="58" rx="3" fill="#fe8019" fill-opacity="1" stroke="#fe8019" stroke-width="1.5"/>
+<text x="1390" y="1176" fill="#fe8019" font-size="14" text-anchor="start" font-weight="bold">homelab</text>
+<text x="1390" y="1197" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">zfs-root, podman services,</text>
+<text x="1390" y="1217" fill="#a89984" font-size="12.5" text-anchor="start" font-weight="normal">traefik, secrets, mover</text>
+</svg>
