@@ -1,4 +1,4 @@
-# GUI terminal emulators. CLI tooling and the nerd font are in modules/core/terminal.
+# GUI terminal emulators. CLI tooling and the nerd font are in modules/core/cli.
 { pkgs, ... }: {
   environment.systemPackages = [ pkgs.ghostty ];
 

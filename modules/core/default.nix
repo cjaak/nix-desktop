@@ -1,9 +1,9 @@
 { DE ? null, lib, ... }: {
   imports = [
+    ./cli
     ./locale
     ./nix
     ./ssh
-    ./terminal
   ] ++ lib.optionals (DE != null) [
     ./boot/systemd
      ];

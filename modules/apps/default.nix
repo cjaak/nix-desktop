@@ -14,7 +14,7 @@ in {
   config = {
     services.mullvad-vpn.enable = true;
 
-    # moved out of core/terminal so headless hosts don't get them
+    # moved out of core/cli so headless hosts don't get them
     environment.systemPackages = with pkgs; [ todoist-electron vhs brightnessctl playerctl ];
 
     home-manager.sharedModules = [

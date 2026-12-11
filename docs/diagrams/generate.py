@@ -243,7 +243,7 @@ def flake_structure():
     s.text(cx + 30, cy + 231, "when DE != null", DIM, 11.5)
     s.text(cx + 30, cy + 262, "ssh: hardening only;", DIM, 11.5)
     s.text(cx + 30, cy + 277, "hosts opt in to sshd", DIM, 11.5)
-    s.chip(cx + 200, cy + 54, 150, "./terminal", RED)
+    s.chip(cx + 200, cy + 54, 150, "./cli", RED)
     s.text(cx + 200, cy + 102, "CLI only, safe on", DIM, 12)
     s.text(cx + 200, cy + 120, "headless hosts", DIM, 12)
     s.text(cx + 200, cy + 150, "home-manager", DIM, 12)
