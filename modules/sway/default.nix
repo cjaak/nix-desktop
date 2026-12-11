@@ -1,5 +1,28 @@
-{ pkgs, username, ... }: {
-  services.greetd = {
+{ config, lib, pkgs, username, ... }:
+let
+  cfg = config.my.sway;
+  swayConfig =
+    builtins.replaceStrings [ "set $mod Mod4" ] [ "set $mod ${cfg.mod}" ] (builtins.readFile ./config)
+    + lib.optionalString cfg.hardware.enable (builtins.readFile ./hardware.conf)
+    + lib.optionalString (cfg.extraConfig != "") ("\n" + cfg.extraConfig);
+in {
+  options.my.sway = {
+    mod = lib.mkOption {
+      type = lib.types.str;
+      default = "Mod4";
+      description = "Modifier for all bindings (Mod4 = Super, Mod1 = Alt).";
+    };
+    hardware.enable = lib.mkEnableOption "touchpad, brightness keys, idle lock, nm/bluetooth applets" // { default = true; };
+    loginManager.enable = lib.mkEnableOption "greetd + tuigreet starting sway" // { default = true; };
+    extraConfig = lib.mkOption {
+      type = lib.types.lines;
+      default = "";
+      description = "Appended to the sway config.";
+    };
+  };
+
+  config = {
+  services.greetd = lib.mkIf cfg.loginManager.enable {
     enable = true;
     settings.default_session = {
       command = "${pkgs.tuigreet}/bin/tuigreet --time --cmd sway";
@@ -50,7 +73,7 @@
       gtk.enable = true;
     };
 
-    xdg.configFile."sway/config".source = ./config;
+    xdg.configFile."sway/config".text = swayConfig;
     xdg.configFile."waybar/config.jsonc".source = ./waybar/config.jsonc;
     xdg.configFile."waybar/style.css".source = ./waybar/style.css;
 
@@ -62,10 +85,12 @@
       slurp              # region select for screenshots
       wl-clipboard       # wl-copy / wl-paste
       wlr-randr          # output management
-      brightnessctl      # backlight control
       playerctl          # media key support
+    ] ++ lib.optionals cfg.hardware.enable [
+      brightnessctl      # backlight control
       networkmanagerapplet
       blueman
     ];
   };
+};
 }

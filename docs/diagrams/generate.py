@@ -164,7 +164,7 @@ def flake_structure():
     s.text(fx + 24, y, "nixosConfigurations = {", BLUE, 14)
     hosts = [("nixos-desktop", "awesome hyprland", GREEN), ("nixos-laptop", "sway", GREEN),
              ("nixos-console", "null  +jovian", ORANGE), ("nixos-server", "null  +homelab", ORANGE),
-             ("winix", "null  +NixOS-WSL", ORANGE)]
+             ("winix", "null  +wsl  user cwiegand", ORANGE)]
     for i, (h, de, c) in enumerate(hosts):
         yy = y + 26 + i * 24
         s.text(fx + 44, yy, h, YELLOW, 13.5)
@@ -222,9 +222,10 @@ def flake_structure():
             (ux + 145, uy + 150)], RED)
     s.chip(ux + 24, uy + 50, 170, "./${username}", PURPLE)
     s.line([(ux + 109, uy + 78), (ux + 109, uy + 96)], PURPLE, sw=1.5)
-    s.chip(ux + 24, uy + 98, 120, "charlie", GREEN)
-    s.text(ux + 156, uy + 110, "fish · git", DIM, 11.5)
-    s.text(ux + 156, uy + 124, "ssh key", DIM, 11.5)
+    s.chip(ux + 24, uy + 98, 112, "charlie", GREEN)
+    s.chip(ux + 146, uy + 98, 120, "cwiegand", GREEN)
+    s.text(ux + 24, uy + 142, "personal git + ssh key", DIM, 10.5)
+    s.text(ux + 170, uy + 142, "work (winix)", DIM, 10.5)
 
     ax = 340
     panel(s, ax, uy, 290, 150, "./assets", RED)
@@ -246,11 +247,13 @@ def flake_structure():
     s.chip(cx + 200, cy + 54, 150, "./cli", RED)
     s.text(cx + 200, cy + 102, "CLI only, safe on", DIM, 12)
     s.text(cx + 200, cy + 120, "headless hosts", DIM, 12)
+    s.text(cx + 200, cy + 200, "dev: my.cli.dev.enable", YELLOW, 11.5)
+    s.text(cx + 200, cy + 216, "direnv · LSPs · devcontainer", DIM, 11.5)
     s.text(cx + 200, cy + 150, "home-manager", DIM, 12)
     s.text(cx + 200, cy + 166, "sharedModules →", DIM, 12)
     s.line([(cx + 350, cy + 68), (cx + 390, cy + 68)], RED, arrow=False, sw=1.5)
-    tools = ["fish", "fonts", "starship", "tmux", "nvim", "yazi"]
-    left, right = tools[:3], tools[3:]
+    tools = ["fish", "fonts", "starship", "tmux", "nvim", "yazi", ("dev", YELLOW, "5 4")]
+    left, right = tools[:4], tools[4:]
     tree(s, cx + 404, cy + 54, left, GREEN, 86, step=34, trunk=cy + 68)
     tree(s, cx + 504, cy + 54, right, GREEN, 76, step=34, trunk=cy + 68)
     s.line([(cx + 390, cy + 68), (cx + 490, cy + 68)], GREEN, arrow=False, sw=1.5)
@@ -310,10 +313,12 @@ def flake_structure():
     x = 700
     panel(s, x, by, 230, 360, "./virt", GREEN)
     s.line([(x + 115, by - 20), (x + 115, by)], GREEN)
-    tree(s, x + 40, by + 54, ["kubernetes", "libvirt", "podman", "waydroid"], GREEN, 150, trunk=by + 34)
-    s.text(x + 40, by + 210, "kind + rootless docker", DIM, 11.5)
-    s.text(x + 40, by + 226, "virt-manager · qemu", DIM, 11.5)
-    s.text(x + 40, by + 242, "ddev · podman-compose", DIM, 11.5)
+    tree(s, x + 40, by + 54, ["ddev", "docker", "kubernetes", "libvirt", "podman", "waydroid"], GREEN, 150, trunk=by + 34)
+    s.text(x + 20, by + 274, "loads on every host;", YELLOW, 11.5)
+    s.text(x + 20, by + 290, "my.virt.* default on", YELLOW, 11.5)
+    s.text(x + 20, by + 306, "where DE != null", YELLOW, 11.5)
+    s.text(x + 20, by + 332, "winix: docker (rootful),", DIM, 11)
+    s.text(x + 20, by + 346, "podman, kubernetes", DIM, 11)
 
     # ./${DE}
     x = 950
@@ -343,7 +348,9 @@ def flake_structure():
     s.text(x + 16, by + 228, "nixos-console", YELLOW, 13)
     tree(s, x + 40, by + 238, [("jovian-nixos", ORANGE, "5 4")], ORANGE, 220, trunk=by + 234)
     s.text(x + 16, by + 296, "winix", YELLOW, 13)
-    tree(s, x + 40, by + 306, [("NixOS-WSL", ORANGE, "5 4")], ORANGE, 220, trunk=by + 302)
+    tree(s, x + 40, by + 306, [("NixOS-WSL", ORANGE, "5 4")], ORANGE, 100, trunk=by + 302)
+    s.chip(x + 150, by + 306, 110, "modules/wsl", ORANGE, dash="5 4")
+    s.text(x + 150, by + 352, "sway · nix-ld", DIM, 10.5)
 
     s.save("flake-structure.svg")
 
@@ -497,17 +504,18 @@ def hosts_diagram():
 
     # --- winix (WSL) -----------------------------------------------------------
     x, y, w, h = 880, 700, 440, 600
-    host_card(s, x, y, w, h, "winix", "WSL · WIP", PURPLE, dash="6 5")
+    host_card(s, x, y, w, h, "winix", "WSL · work", PURPLE, dash="6 5")
     s.text(x + 30, y + 86, "System", FG, 15)
-    kv_table(s, x + 22, y + 98, [("user", "charlie"), ("host", "winix"), ("shell", "fish"),
-                                  ("de/wm", "none")], 78, 318)
-    s.rect(x + 22, y + 250, w - 44, 120, stroke=GRAY, fill="none", rx=10, dash="3 4")
-    s.text(x + 40, y + 280, "The CLI setup on WSL.", DIM, 13)
-    s.text(x + 40, y + 302, "Goes through ./. with DE = null", DIM, 13)
-    s.text(x + 40, y + 324, "like the server, so it gets", DIM, 13)
-    s.text(x + 40, y + 346, "core + users, nothing graphical.", DIM, 13)
+    kv_table(s, x + 22, y + 98, [("user", "cwiegand"), ("host", "winix"), ("shell", "fish"),
+                                  ("de/wm", "sway in WSLg"), ("git", "work identity")], 78, 318)
+    s.rect(x + 22, y + 272, w - 44, 136, stroke=GRAY, fill="none", rx=10, dash="3 4")
+    s.text(x + 40, y + 300, "Work laptop, made to match the desktop.", DIM, 13)
+    s.text(x + 40, y + 322, "`start-sway` runs the laptop's sway", DIM, 13)
+    s.text(x + 40, y + 344, "config nested in WSLg (rofi, waybar).", DIM, 13)
+    s.text(x + 40, y + 366, "docker + kind + podman, devcontainers,", DIM, 13)
+    s.text(x + 40, y + 388, "IntelliJ remote dev via nix-ld.", DIM, 13)
     section(s, x, y + 500, w, "Modules", PURPLE)
-    module_chips(s, x, y + 536, w, [("core", RED), ("NixOS-WSL", ORANGE)])
+    module_chips(s, x, y + 536, w, [("core", RED), ("virt", GREEN), ("sway", PURPLE), ("wsl", ORANGE)])
 
     # --- shared module key -------------------------------------------------------
     x, y, w, h = 1350, 700, 440, 600

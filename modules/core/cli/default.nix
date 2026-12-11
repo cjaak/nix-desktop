@@ -2,6 +2,7 @@
 # Terminal emulators live in modules/apps/terminal. The nerd font stays here so WSLg apps on winix get it too.
 { pkgs, ... }: {
   imports = [
+    ./dev.nix
     ./fish
     ./fonts
   ];

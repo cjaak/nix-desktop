@@ -1,5 +1,5 @@
-{ pkgs, username, ... }:
-{
+{ config, lib, pkgs, username, ... }:
+lib.mkIf config.my.virt.libvirt.enable {
   virtualisation = {
     libvirtd = {
       enable = true;

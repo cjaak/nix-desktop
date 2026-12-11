@@ -44,12 +44,11 @@
 
     # Every host goes through ./. (default.nix): ./hosts/${hostName}, ./users/${username},
     # ./modules (core always; apps/hardware/virt + ./${DE} only when DE != null).
-    mkHost = { hostName, DE ? null, extraModules ? [], extraArgs ? {}, lib ? nixpkgs.lib }:
+    mkHost = { hostName, username ? "charlie", DE ? null, extraModules ? [], extraArgs ? {}, lib ? nixpkgs.lib }:
       lib.nixosSystem {
         inherit system;
         specialArgs = {
-          username = "charlie";
-          inherit hostName DE system;
+          inherit hostName username DE system;
           inputs = attrs;
         } // extraArgs // attrs;
         modules = [ ./. ] ++ extraModules;
@@ -89,7 +88,8 @@
       };
       winix = mkHost {
         hostName = "winix";
-        extraModules = [ NixOS-WSL.nixosModules.default ];
+        username = "cwiegand";   # work machine: separate user + git identity
+        extraModules = [ NixOS-WSL.nixosModules.default ./modules/wsl ];
       };
     };
 

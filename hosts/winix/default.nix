@@ -1,12 +1,21 @@
-{ username, hostName, nixpkgs, ... }: {
-  # NixOS-WSL: no bootloader, no DE. Gets core (nix, terminal, locale) + users via ./. like every host.
-  wsl = {
-    enable = true;
-    defaultUser = username;
-  };
-
+{ hostName, nixpkgs, ... }: {
+  # WSL basics, interop, sway-in-WSLg: modules/wsl. User + git identity: users/cwiegand.
   networking.hostName = hostName;
   nix.registry.nixpkgs.flake = nixpkgs;
 
-  system.stateVersion = "26.11";
+  my.virt = {
+    # system daemon + docker group: IntelliJ dev containers and its WSL docker connection
+    # expect /var/run/docker.sock, which rootless docker doesn't provide
+    docker = {
+      enable = true;
+      rootless = false;
+    };
+    podman.enable = true;
+    kubernetes.enable = true;   # kind on the docker daemon above
+  };
+
+  my.cli.dev.enable = true;
+
+  # In-place upgrade of the original nixos-wsl install: keep the stateVersion it was created with.
+  system.stateVersion = "22.05";
 }

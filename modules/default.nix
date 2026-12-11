@@ -6,9 +6,9 @@ let
 in {
   imports = [
     ./core
+    ./virt   # every host; each part is a my.virt.* option, on by default where DE != null
   ] ++ lib.optionals (deList != []) [
     ./apps
     ./hardware
-    ./virt
   ] ++ map (de: ./. + "/${de}") deList;
 }
