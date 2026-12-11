@@ -31,12 +31,29 @@
       url = "github:outfoxxed/hy3";
       inputs.hyprland.follows = "hyprland";
     };
+    NixOS-WSL = {
+      url = "github:nix-community/NixOS-WSL";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     claude-desktop.url = "github:poeck/claude-desktop-nix-flake";
   };
 
-  outputs = { self, nixpkgs, nixpkgs-unstable, deploy-rs, jovian-nixos, ... }@attrs:
+  outputs = { self, nixpkgs, deploy-rs, jovian-nixos, NixOS-WSL, ... }@attrs:
   let
     system = "x86_64-linux";
+
+    # Every host goes through ./. (default.nix): ./hosts/${hostName}, ./users/${username},
+    # ./modules (core always; apps/hardware/virt + ./${DE} only when DE != null).
+    mkHost = { hostName, DE ? null, extraModules ? [], extraArgs ? {}, lib ? nixpkgs.lib }:
+      lib.nixosSystem {
+        inherit system;
+        specialArgs = {
+          username = "charlie";
+          inherit hostName DE system;
+          inputs = attrs;
+        } // extraArgs // attrs;
+        modules = [ ./. ] ++ extraModules;
+      };
 
   in {
     deploy.nodes.nixos-server = {
@@ -52,61 +69,33 @@
     };
 
     nixosConfigurations = {
-        nixos-desktop = nixpkgs.lib.nixosSystem {
-          inherit system;
-          specialArgs = {
-            username = "charlie";
-            hostName = "desktop";
-            DE = [ "awesome" "hyprland" ];
-            inputs = attrs;
-           inherit system;
-           } //attrs;
-          modules = [./.];
-       };
-       nixos-server = nixpkgs.lib.nixosSystem {
-         inherit system;
-         specialArgs = {
-           username = "charlie";
-           hostName = "server";
-           DE = null;
-           vars = import ./hosts/server/vars.nix;
-           inputs = attrs;
-          inherit system;
-          } //attrs;
-         modules = [
-            ./.
-            ./modules/homelab
-            ./modules/agenix
-         ];
+      nixos-desktop = mkHost {
+        hostName = "desktop";
+        DE = [ "awesome" "hyprland" ];
       };
-       nixos-laptop = nixpkgs.lib.nixosSystem {
-         inherit system;
-         specialArgs = {
-           username = "charlie";
-           hostName = "laptop";
-           DE = [ "sway" ];
-           inputs = attrs;
-          inherit system;
-          } //attrs;
-         modules = [./.];
-       };
-       nixos-console = jovian-nixos.inputs.nixpkgs.lib.nixosSystem {
-         inherit system;
-         specialArgs = {
-           username = "charlie";
-           hostName = "console";
-           DE = null;
-           inherit system;
-         } // attrs;
-         modules = [
-           ./.
-           jovian-nixos.nixosModules.default
-         ];
-       };
+      nixos-laptop = mkHost {
+        hostName = "laptop";
+        DE = [ "sway" ];
+      };
+      nixos-server = mkHost {
+        hostName = "server";
+        extraArgs.vars = import ./hosts/server/vars.nix;
+        extraModules = [ ./modules/homelab ./modules/agenix ];
+      };
+      nixos-console = mkHost {
+        hostName = "console";
+        lib = jovian-nixos.inputs.nixpkgs.lib;
+        extraModules = [ jovian-nixos.nixosModules.default ];
+      };
+      winix = mkHost {
+        hostName = "winix";
+        extraModules = [ NixOS-WSL.nixosModules.default ];
+      };
     };
+
     templates.default = {
       path = ./.;
-      description = "The default template for Eriim's nixflakes.";
+      description = "charlie's nix-config";
     };
   };
 }

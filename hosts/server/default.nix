@@ -1,6 +1,6 @@
 { config, pkgs, lib, username, ... }:
 {
-  imports = [ ./nixos-server ];
+  imports = [ ./machine.nix ];
 
   system.stateVersion = "22.11";
 

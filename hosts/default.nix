@@ -1,7 +1,4 @@
 { hostName, ... }:
 {
-  imports = [
-    ./${hostName}
-    ./internationalisation
-  ];
+  imports = [ ./${hostName} ];
 }
