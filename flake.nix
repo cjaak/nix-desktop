@@ -36,6 +36,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     claude-desktop.url = "github:poeck/claude-desktop-nix-flake";
+    nerv-boot = {
+      url = "git+https://codeberg.org/GuillotineMelody/nervboot";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = { self, nixpkgs, deploy-rs, jovian-nixos, NixOS-WSL, ... }@attrs:

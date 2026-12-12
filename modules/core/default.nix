@@ -5,6 +5,6 @@
     ./nix
     ./ssh
   ] ++ lib.optionals (DE != null) [
-    ./boot/systemd
+    ./boot/nerv
      ];
 }

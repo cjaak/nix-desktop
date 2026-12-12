@@ -604,6 +604,27 @@
         "type": "github"
       }
     },
+    "nerv-boot": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "rust-overlay": "rust-overlay"
+      },
+      "locked": {
+        "lastModified": 1791300367,
+        "narHash": "sha256-PnTy/TmckYIsoQoN4CQCkWoX/ZiVPsDLocPPu0hOdhQ=",
+        "ref": "refs/heads/main",
+        "rev": "ba5bc2a582474b71ebc3c04cff8ac0f12dbe2969",
+        "revCount": 4,
+        "type": "git",
+        "url": "https://codeberg.org/GuillotineMelody/nervboot"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://codeberg.org/GuillotineMelody/nervboot"
+      }
+    },
     "nix-github-actions": {
       "inputs": {
         "nixpkgs": [
@@ -810,11 +831,33 @@
         "hy3": "hy3",
         "hyprland": "hyprland",
         "jovian-nixos": "jovian-nixos",
+        "nerv-boot": "nerv-boot",
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs_5",
         "nixpkgs-unstable": "nixpkgs-unstable",
         "nur": "nur",
         "recyclarr-configs": "recyclarr-configs"
+      }
+    },
+    "rust-overlay": {
+      "inputs": {
+        "nixpkgs": [
+          "nerv-boot",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1791276535,
+        "narHash": "sha256-iwqAmHTX1IgzTumJR3JayNAQAo5xEmmOuGzB6b2pT/Q=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "b962e5d0c8cd97196c6a882d659fe451b52ad989",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
       }
     },
     "systems": {
